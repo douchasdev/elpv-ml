@@ -1,0 +1,22 @@
+MÉTRICAS DO MODELO LBP + SVM
+========================================
+
+Accuracy: 0.7124
+Precision Macro: 0.7056
+Recall Macro: 0.7048
+F1-score Macro: 0.7052
+
+Precision Classe Defeituosa: 0.6636
+Recall Classe Defeituosa: 0.6547
+F1-score Classe Defeituosa: 0.6591
+
+RELATÓRIO COMPLETO
+========================================
+              precision    recall  f1-score   support
+
+   Funcional       0.75      0.75      0.75       302
+  Defeituosa       0.66      0.65      0.66       223
+
+    accuracy                           0.71       525
+   macro avg       0.71      0.70      0.71       525
+weighted avg       0.71      0.71      0.71       525
